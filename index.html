@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PHOENIX ($PHNX) — From Ashes to Greatness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html"><span class="flame">🔥</span> PHOENIX <span class="ticker">$PHNX</span></a>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>From <span class="neon-ash">Ashes</span> to <span class="neon-rise">Greatness</span></h1>
+    <p class="subtitle">The people’s flame on Pump — narrative + utility: governance, burn-to-rise rituals, challenges, and art.</p>
+    <div id="phoenixCanvasWrap">
+      <!-- Canvas fire + particles -->
+      <canvas id="fireCanvas" width="720" height="420" aria-label="Phoenix rising animation"></canvas>
+      <!-- SVG Phoenix that rises -->
+      <svg id="phoenixSVG" viewBox="0 0 600 600" role="img" aria-label="Rising Phoenix">
+        <defs>
+          <linearGradient id="pFire" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#f1f2ff"/>
+            <stop offset="45%" stop-color="#00f5d4"/>
+            <stop offset="100%" stop-color="#ff0a54"/>
+          </linearGradient>
+          <filter id="softGlow">
+            <feGaussianBlur stdDeviation="6" result="blur" />
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+        </defs>
+        <g id="phoenixGroup" transform="translate(300,520) scale(1)">
+          <path d="M0,-60 C-40,-120 -60,-190 -10,-240 C40,-190 20,-120 0,-60 Z" fill="url(#pFire)" filter="url(#softGlow)"/>
+          <path d="M0,-80 C-40,-100 -160,-100 -260,-180 C-160,-140 -80,-180 -20,-160" fill="url(#pFire)" opacity="0.9"/>
+          <path d="M0,-80 C40,-100 160,-100 260,-180 C160,-140 80,-180 20,-160" fill="url(#pFire)" opacity="0.9"/>
+          <path d="M0,-60 C-10,20 -40,120 -10,240 C40,120 10,20 0,-60 Z" fill="url(#pFire)" opacity="0.95"/>
+          <path d="M-6,-75 C-4,-87 4,-87 6,-75 C8,-67 4,-63 0,-63 C-4,-63 -8,-67 -6,-75 Z" fill="#1a0b2e"/>
+        </g>
+      </svg>
+    </div>
+    <div class="cta-row">
+      <a class="btn neon" href="#utility">Explore Utility</a>
+      <a class="btn outline" href="about.html">Read the Story</a>
+    </div>
+  </section>
+
+  <section id="utility" class="utility">
+    <h2>Utility that fuels the fire</h2>
+    <div class="grid3">
+      <article class="card">
+        <h3>Governance (Lite → On‑Chain)</h3>
+        <p>Community votes guide campaigns, partnerships, and treasury. Start with simple polls, grow to on‑chain votes.</p>
+      </article>
+      <article class="card">
+        <h3>Burn‑to‑Rise Rituals</h3>
+        <p>Burn $PHNX to mint limited Phoenix art & rank up from Spark → Ember → Inferno. Scarcity meets symbolism.</p>
+      </article>
+      <article class="card">
+        <h3>Rise Challenges & Rewards</h3>
+        <p>Monthly creative + story challenges. Earn $PHNX, badges, and collector NFTs for contributions that spread the flame.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <h2>Art & NFT Previews</h2>
+    <div class="images">
+      <figure><img src="assets/phoenix.svg" alt="Phoenix emblem neon"/><figcaption>PHNX Emblem</figcaption></figure>
+      <figure><img src="assets/phnx_img_1.png" alt="Rugged to Phoenix meme"/><figcaption>“Second Chance”</figcaption></figure>
+      <figure><img src="assets/phnx_img_2.png" alt="Utility roadmap infographic"/><figcaption>Utility Roadmap</figcaption></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2025 PHOENIX • $PHNX • <span class="tiny">#WeRiseTogether</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
